@@ -1,5 +1,17 @@
 {
  "arquivos": {
+  "boletins/GB.txt": {
+   "bytes": 4421,
+   "md5": "4c4a21042caf65e287778d6c7554b38a"
+  },
+  "boletins/GBA.txt": {
+   "bytes": 11105,
+   "md5": "ff12326adbb0ee8c60e3a9dad860de86"
+  },
+  "boletins/GBC.txt": {
+   "bytes": 2798,
+   "md5": "a05f154be972a72696ab1be047e1892b"
+  },
   "resumos/A2600.tsv.gz": {
    "bytes": 92581,
    "md5": "8362a52812d807013d508fc7be40764a"
@@ -57,6 +69,6 @@
    "md5": "c7a5b1e74b4ff344a315d4cfda9f7efa"
   }
  },
- "gerado": "2026-11-27T16:24:30Z",
- "versao": 1
+ "gerado": "2026-11-27T16:25:09Z",
+ "versao": 2
 }
