@@ -1,0 +1,90 @@
+## GBA|Castlevania - Aria of Sorrow (USA)
+historia=Em 2035, durante um eclipse, o estudante Soma Cruz e puxado para dentro do castelo de Dracula. Uma profecia diz que o Senhor das Trevas vai renascer, e Soma descobre que pode absorver a alma dos monstros que derrota.
+personagens=Soma Cruz e Mina Hakuba, sua amiga; Genya Arikado, um misterioso agente do governo; e Graham Jones, um pregador que quer o poder de Dracula para si.
+importancia=E considerado um dos melhores Castlevania e um dos melhores jogos do GBA. O sistema de almas virou marca da serie e o roteiro revela um segredo que os fas lembram ate hoje.
+jogabilidade=Exploracao no estilo metroidvania: um castelo enorme interligado, armas, magias e mais de 100 almas que dao poderes. Ha varios finais conforme os itens que voce encontra. Uns 8 a 10 horas.
+curiosidades=Ganhou uma continuacao direta no Nintendo DS, Dawn of Sorrow. Depois de terminar, abre-se um modo para jogar com outro personagem.
+
+## GBA|Metroid Fusion (USA)
+historia=Samus e infectada por um parasita chamado X durante uma missao e quase morre. Ela sobrevive com uma vacina feita com celulas de um Metroid e vai a estacao espacial B.S.L., onde os X estao copiando criaturas e ate ela mesma: o SA-X.
+personagens=Samus Aran; o computador da nave, que ela chama de Adam por lembrar um antigo comandante; e o SA-X, uma copia dela com todos os seus poderes, que persegue o jogador.
+importancia=Primeiro Metroid 2D novo em oito anos. Apostou numa historia mais guiada e em momentos de suspense, e virou referencia de tensao em jogos de acao 2D.
+jogabilidade=Acao e exploracao em 2D, com setores da estacao liberados aos poucos. Voce absorve os parasitas X para recuperar energia e habilidades. Cerca de 5 a 7 horas.
+curiosidades=Ligado ao Metroid Prime do GameCube, liberava conteudo extra. As fugas do SA-X sao lembradas como algumas das partes mais tensas da serie.
+
+## GBA|Advance Wars (USA)
+historia=Voce e o conselheiro das tropas da Orange Star e enfrenta as invasoes de nacoes vizinhas. Aos poucos, descobre que uma quinta nacao, a Black Hole, esta manipulando a guerra.
+personagens=Andy, o mecanico otimista; Max, o especialista em tanques; Sami, das tropas a pe; e Sturm, o comandante sombrio da Black Hole.
+importancia=Foi a primeira vez que a serie Wars da Intelligent Systems saiu do Japao. Tornou a estrategia por turnos acessivel e virou um classico do GBA.
+jogabilidade=Estrategia por turnos num mapa quadriculado: infantaria, tanques, avioes e navios, cada um forte contra uns e fraco contra outros. Cada comandante tem um poder especial. Tem editor de mapas e partidas para ate 4 pessoas.
+curiosidades=O lancamento no Japao atrasou por causa dos atentados de 11 de setembro de 2001, e so saiu la anos depois numa coletanea.
+
+## GBA|Golden Sun - The Lost Age (USA, Europe)
+historia=Continua o primeiro Golden Sun, agora do ponto de vista de quem era o vilao: Felix e seus companheiros querem acender os quatro Farois elementais, convencidos de que isso vai salvar o mundo de Weyard.
+personagens=Felix, Jenna, Sheba e Piers, cada um ligado a um elemento; e, mais tarde, o grupo do primeiro jogo liderado por Isaac.
+importancia=E um dos RPGs mais bonitos e ambiciosos do GBA. Da para transferir o save do primeiro jogo, mantendo itens e niveis, algo raro na epoca.
+jogabilidade=RPG por turnos com a Psynergy, uma magia que tambem serve para resolver quebra-cabecas no mapa, e os Djinn, criaturas que mudam as classes e permitem invocacoes. Passa facil de 30 horas.
+curiosidades=A transferencia de save podia ser feita por cabo ou digitando uma senha enorme. A historia so faz sentido completo jogando os dois.
+
+## GBA|Mega Man Zero (USA, Europe)
+historia=Cem anos depois da serie Mega Man X, a cientista Ciel desperta Zero, um robo lendario, para defender a Resistencia dos Reploids. A cidade Neo Arcadia caca os robos considerados defeituosos.
+personagens=Zero, Ciel e o Cyber-elf Passy; do outro lado, o lider de Neo Arcadia, uma copia de X, e seus quatro guardioes.
+importancia=Comecou uma serie de quatro jogos muito respeitada pela acao precisa e pela historia mais adulta da franquia Mega Man.
+jogabilidade=Acao 2D dificil, com espada, pistola e outras armas que evoluem com o uso. As missoes dao nota no final, e os Cyber-elfs dao ajudas permanentes ou temporarias.
+curiosidades=Foi desenvolvido pela Inti Creates, com o criador de Mega Man, Keiji Inafune, na producao. E conhecido por ser bem mais dificil que os Mega Man da epoca.
+
+## GBA|Mario & Luigi - Superstar Saga (Europe) (En,Fr,De,Es,It)
+historia=A voz da Princesa Peach e roubada pela bruxa Cackletta e seu ajudante Fawful. Mario e Luigi viajam ao reino vizinho, Beanbean, para recuperar a voz, e ate o Bowser acaba ajudando.
+personagens=Mario e Luigi, controlados juntos; Cackletta, a bruxa; Fawful, conhecido pelas frases sem sentido; e o Principe Peasley, de Beanbean.
+importancia=Inaugurou a serie Mario & Luigi, RPGs com humor e batalhas que pedem reflexo. Deu ao Luigi um papel de verdade ao lado do irmao.
+jogabilidade=RPG por turnos em que cada irmao e controlado por um botao: apertar na hora certa aumenta o dano e ajuda a desviar. No mapa, os dois combinam habilidades para resolver quebra-cabecas.
+curiosidades=Foi feito pela AlphaDream, com ex-integrantes da Square. Fawful virou um dos vilaoes mais queridos pelos fas.
+
+## GBA|Fire Emblem - The Sacred Stones (Europe) (En,Fr,De,Es,It)
+historia=O imperio de Grado ataca o reino aliado de Renais sem aviso. Os gemeos Eirika e Ephraim, herdeiros de Renais, seguem caminhos separados para descobrir por que o imperador mudou e o que ha por tras das Pedras Sagradas.
+personagens=Eirika e Ephraim, os protagonistas; Lyon, o principe de Grado e amigo de infancia dos dois; e dezenas de aliados que voce recruta pelo caminho.
+importancia=Um dos Fire Emblem mais acessiveis, com um mapa-mundo para treinar e classes que se ramificam. Otima porta de entrada para a serie.
+jogabilidade=Estrategia por turnos com o triangulo de armas (espada, lanca, machado). Se um personagem cai, ele morre de verdade. Conversas de apoio entre aliados revelam historias e dao bonus.
+curiosidades=A historia se divide no meio: voce escolhe seguir Eirika ou Ephraim, e cada rota tem capitulos proprios.
+
+## GBA|Harvest Moon - Friends of Mineral Town (USA)
+historia=Voce herda uma fazenda abandonada perto de Mineral Town e tem anos para reconstrui-la, conhecer os moradores e, se quiser, casar e formar uma familia.
+personagens=Os moradores da cidade, cada um com rotina e personalidade: o ferreiro, o medico, a familia do armazem e as possiveis noivas, como Popuri, Karen e Mary.
+importancia=E um remake portatil de Harvest Moon: Back to Nature e um dos mais queridos da serie. Muita gente o aponta como inspiracao direta para Stardew Valley.
+jogabilidade=Plantar, criar animais, minerar, pescar, participar de festivais e fazer amizade com presentes. Cada dia tem horario e cansaco, e as estacoes mudam o que da para fazer.
+curiosidades=Existe uma versao alternativa, More Friends of Mineral Town, em que voce joga como menina e as opcoes de casamento mudam.
+
+## GBA|Kirby & The Amazing Mirror (USA) (Virtual Console)
+historia=Um Meta Knight sombrio sai do Mundo dos Espelhos e divide Kirby em quatro Kirbys de cores diferentes. Eles precisam reunir os pedacos do espelho quebrado para salvar o mundo.
+personagens=Os quatro Kirbys (rosa, amarelo, vermelho e verde), Meta Knight e sua copia sombria, Dark Meta Knight.
+importancia=Trocou as fases em linha reta por um mundo aberto interligado, no estilo Metroid, algo diferente na serie Kirby.
+jogabilidade=Kirby engole inimigos e copia os poderes deles. O mundo e um labirinto de areas ligadas por espelhos, e voce pode chamar os outros Kirbys pelo celular, controlados pelo computador ou por amigos.
+curiosidades=O telefone do jogo tem bateria que se gasta, e chamar ajuda na hora certa e parte da estrategia.
+
+## GBA|Final Fantasy Tactics Advance (USA) (Virtual Console)
+historia=Marche e seus amigos de escola encontram um livro antigo e acordam num mundo de fantasia chamado Ivalice. La, cada um vive a vida que sempre quis, e Marche precisa decidir se vale a pena voltar para a realidade.
+personagens=Marche, que quer ir para casa; Ritz, Mewt e Doned, que preferem ficar; e o clã de aventureiros que voce monta.
+importancia=Levou a estrategia profunda de Final Fantasy Tactics para o portatil, com uma historia mais leve sobre escapar da realidade.
+jogabilidade=Batalhas taticas por turnos com dezenas de classes e habilidades aprendidas pelos equipamentos. Cada luta tem leis dos Juizes que proibem certas acoes, e quebra-las tem consequencia.
+curiosidades=Tem mais de 300 missoes. Ivalice, o mundo do jogo, tambem e o cenario de Final Fantasy XII.
+
+## GBA|Metroid - Zero Mission (USA) (Virtual Console)
+historia=Recria a primeira missao de Samus Aran: ir ao planeta Zebes destruir os Piratas Espaciais e o Mother Brain. Depois do final original, a historia continua com uma parte inedita.
+personagens=Samus Aran, os Piratas Espaciais, o Mother Brain e o dragao Ridley.
+importancia=Um remake que muitos consideram a melhor forma de conhecer a origem de Metroid, com a parte nova revelando mais sobre Samus.
+jogabilidade=Exploracao 2D com caminhos que se abrem com novos poderes, como bombas e o gancho. Recompensa quem procura atalhos e termina rapido.
+curiosidades=Ao terminar, da para jogar o Metroid original de NES dentro do cartucho. A parte final inedita mostra Samus sem a armadura.
+
+## GBA|Super Mario Advance 4 - Super Mario Bros. 3 (USA)
+historia=Bowser e os sete Koopalings tomam os cetros magicos dos reis do Mushroom World e os transformam em animais. Mario e Luigi atravessam oito mundos para recuperar os cetros e salvar a Princesa.
+personagens=Mario, Luigi, a Princesa, os Koopalings (os sete filhos de Bowser) e o proprio Bowser.
+importancia=Super Mario Bros. 3 e um dos jogos mais aclamados de todos os tempos. Esta versao traz o jogo completo com graficos melhorados e vozes.
+jogabilidade=Plataforma 2D com mapa de mundo, roupas de poder (folha de guaxinim, sapo, tanooki) e minigames. O e-Reader permitia adicionar fases extras.
+curiosidades=As fases do e-Reader foram lancadas em cartoes que se passavam no leitor; muitas so foram vistas fora do Japao anos depois.
+
+## GBA|Pokemon - Emerald Version (USA, Europe)
+historia=Na regiao de Hoenn, voce comeca a jornada e cai no meio do conflito entre a Equipe Magma, que quer aumentar a terra, e a Equipe Aqua, que quer aumentar o mar. Os lendarios Groudon e Kyogre despertam e so Rayquaza pode acalma-los.
+personagens=O protagonista e o rival (Brendan ou May), os lideres das duas equipes, Maxie e Archie, e o campeao Wallace.
+importancia=Versao definitiva da terceira geracao, com a Battle Frontier, um parque de desafios que muitos consideram o melhor pos-jogo de Pokemon.
+jogabilidade=Captura e batalha por turnos, agora com habilidades e naturezas em cada Pokemon e batalhas em dupla. Concursos de beleza e bases secretas completam a aventura.
+curiosidades=O relogio interno faz eventos como mares e berries dependerem do tempo real.

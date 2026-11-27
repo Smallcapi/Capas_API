@@ -1,0 +1,27 @@
+## GB|Pokemon - Red Version (USA, Europe) (SGB Enhanced)
+historia=Voce e um garoto de Pallet Town que recebe do Professor Oak seu primeiro Pokemon e uma missao: registrar todas as 151 criaturas na Pokedex. No caminho, enfrenta os oito lideres de ginasio da regiao de Kanto, desmonta os planos da Equipe Rocket e chega a Liga Pokemon, onde o ultimo desafio e o seu rival de infancia.
+personagens=O protagonista (Red) fala pouco: quem conduz a historia sao os outros. O rival Blue esta sempre um passo a frente; o Professor Oak e o mentor; Giovanni comanda a Equipe Rocket e tambem lidera um ginasio. Pikachu, Charmander, Squirtle e Bulbasaur nasceram aqui.
+importancia=Junto com o Blue, criou um dos maiores fenomenos da historia dos jogos. A ideia de trocar Pokemon pelo cabo link, porque cada versao tem criaturas exclusivas, transformou o Game Boy num aparelho social e deu origem a anime, cartas e filmes.
+jogabilidade=RPG por turnos: voce captura criaturas enfraquecendo-as em batalha, monta um time de ate seis e explora cidades, rotas e cavernas. Tipos (fogo, agua, planta...) tem vantagens uns sobre os outros. Leva cerca de 25 a 30 horas para terminar.
+curiosidades=O jogo saiu no Japao em 1996 em duas versoes, Red e Green. Mew, o Pokemon 151, foi incluido em segredo perto do fim do desenvolvimento e so era distribuido em eventos. Varios erros de programacao, como o MissingNo., viraram lendas entre os jogadores.
+
+## GB|Super Mario Land 2 - 6 Golden Coins (USA, Europe)
+historia=Enquanto Mario estava fora, Wario tomou o castelo dele na Mario Land e trancou o portao com magia. Para entrar, Mario precisa recuperar as seis moedas de ouro espalhadas por zonas tematicas: uma arvore gigante, uma abobora assombrada, a lua e ate dentro de um Mario mecanico.
+personagens=E a estreia de Wario, o rival invejoso de Mario, que depois ganharia uma serie propria. Os chefes de cada zona guardam as moedas, e o Mario coelho (com orelhas que planam) aparece pela primeira vez.
+importancia=Mostrou que o Game Boy aguentava um Mario grande, com sprites maiores e um mapa para escolher a ordem das fases. Por apresentar o Wario, abriu caminho para a serie Wario Land.
+jogabilidade=Plataforma 2D classica com cogumelo, flor de fogo e cenoura. As seis zonas podem ser feitas em qualquer ordem, e varias fases tem saidas secretas. E curto, umas 3 a 4 horas, e mais facil que os Marios de mesa.
+curiosidades=Ao contrario do primeiro Super Mario Land, este salva o progresso. O nome Wario junta a palavra japonesa warui (mau) com Mario, e o W e o M de cabeca para baixo.
+
+## GB|Wario Land - Super Mario Land 3 (World)
+historia=Wario quer um castelo maior que o de Mario. Para isso, invade a Kitchen Island e tenta roubar a estatua de ouro da Princesa Peach que os piratas Brown Sugar guardam. Quanto mais tesouros e moedas juntar, maior o castelo que ele ganha no final.
+personagens=Wario, agora o heroi; o Capitao Syrup, lider dos piratas, que vira personagem recorrente; e os inimigos da ilha, que Wario derruba com trombadas.
+importancia=Foi a virada de Wario de vilao para protagonista. O jogo trocou o pulo em cima dos inimigos por trombadas e chapeus de poderes, criando uma serie com identidade propria.
+jogabilidade=Plataforma com chapeus que dao poderes (touro, jato, dragao) e muitos tesouros escondidos. O final depende de quanto dinheiro voce juntou, o que incentiva a voltar nas fases.
+curiosidades=Tem seis finais diferentes, conforme o tamanho da fortuna. E o ultimo jogo com Super Mario Land no nome.
+
+## GB|Donkey Kong (Japan, USA) (En) (SGB Enhanced)
+historia=Comeca como o arcade de 1981: Mario sobe as vigas para salvar Pauline do Donkey Kong. Depois das quatro fases conhecidas, o macaco foge com ela, e comeca uma aventura nova com mais de 90 fases por cidades, florestas e torres.
+personagens=Mario, Pauline e Donkey Kong, alem do Donkey Kong Jr. que ajuda o pai em algumas partes.
+importancia=E considerado o precursor da serie Mario vs. Donkey Kong. Mostrou que um arcade antigo podia virar um jogo de quebra-cabeca e plataforma enorme no Game Boy.
+jogabilidade=Cada fase e um quebra-cabeca: achar a chave e levar ate a porta, usando pulos acrobaticos (parada de maos, salto triplo) e itens. A cada quatro fases ha um confronto com o Donkey Kong.
+curiosidades=Foi um dos primeiros jogos com recursos especiais no Super Game Boy, como moldura e cores proprias. E conhecido entre fas como Donkey Kong 94.

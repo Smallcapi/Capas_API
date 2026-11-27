@@ -1,0 +1,62 @@
+{
+ "arquivos": {
+  "resumos/A2600.tsv.gz": {
+   "bytes": 92581,
+   "md5": "8362a52812d807013d508fc7be40764a"
+  },
+  "resumos/A7800.tsv.gz": {
+   "bytes": 15158,
+   "md5": "9affa718763c1dc571903c32b5601930"
+  },
+  "resumos/FC.tsv.gz": {
+   "bytes": 261089,
+   "md5": "8cbbfe66398647a233efb39981706dd0"
+  },
+  "resumos/GB.tsv.gz": {
+   "bytes": 104562,
+   "md5": "22d1f7de4cdb8c6d982cf213a0c171bc"
+  },
+  "resumos/GBA.tsv.gz": {
+   "bytes": 211958,
+   "md5": "506a171ef44907ee409398b4fcf77030"
+  },
+  "resumos/GBC.tsv.gz": {
+   "bytes": 69599,
+   "md5": "40996598209c4d97d3417c02893ef2a9"
+  },
+  "resumos/GG.tsv.gz": {
+   "bytes": 42082,
+   "md5": "fa6e00cb35bdab3f37b8379b7a92b2f1"
+  },
+  "resumos/LYNX.tsv.gz": {
+   "bytes": 9668,
+   "md5": "d17a96fb5b0b3f27df77ac8259b166cf"
+  },
+  "resumos/MD.tsv.gz": {
+   "bytes": 165729,
+   "md5": "e125262a65225dc561f4318aa5e0fcb2"
+  },
+  "resumos/NGPC.tsv.gz": {
+   "bytes": 4909,
+   "md5": "7f9c6d4a74d47478e4a62ae373834804"
+  },
+  "resumos/PCE.tsv.gz": {
+   "bytes": 19908,
+   "md5": "b009d1038ae5b737334872f2027af01a"
+  },
+  "resumos/PS.tsv.gz": {
+   "bytes": 1076485,
+   "md5": "639e903c320bb6b58149b9e62e384c67"
+  },
+  "resumos/SFC.tsv.gz": {
+   "bytes": 185603,
+   "md5": "8272547e53e40a108eb0e12913132c87"
+  },
+  "resumos/SMS.tsv.gz": {
+   "bytes": 60378,
+   "md5": "c7a5b1e74b4ff344a315d4cfda9f7efa"
+  }
+ },
+ "gerado": "2026-11-27T16:24:30Z",
+ "versao": 1
+}

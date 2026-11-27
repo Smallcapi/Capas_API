@@ -1,0 +1,20 @@
+## GBC|Pokemon - Crystal Version (USA)
+historia=A aventura se passa em Johto, tres anos depois de Red e Blue. Voce recebe um Pokemon do Professor Elm, persegue um rival que roubou um Pokemon do laboratorio e investiga o lendario Suicune, que aparece pelo caminho. Depois da Liga, ainda da para voltar a Kanto.
+personagens=Pela primeira vez da para jogar como menina (Kris). O rival Silver e filho do lider da Equipe Rocket; Eusine persegue Suicune; e Red, o heroi do primeiro jogo, espera no topo do Monte Prata.
+importancia=E a versao mais completa da segunda geracao, que trouxe relogio de tempo real, dia e noite, criacao de Pokemon (breeding) e 100 criaturas novas. Muitos fas a consideram a melhor aventura Pokemon portatil.
+jogabilidade=RPG de captura e batalha por turnos, com 16 insignias no total somando Johto e Kanto. Animacoes nas batalhas e a Torre de Batalha sao exclusivas do Crystal. Facilmente passa de 40 horas.
+curiosidades=Usa o relogio do cartucho, entao eventos dependem da hora e do dia da semana. A versao japonesa tinha batalhas pelo celular, que nao chegaram ao ocidente.
+
+## GBC|Harvest Moon GBC (USA) (SGB Enhanced) (GB Compatible)
+historia=Seu pai precisou viajar e deixou a fazenda da familia com voce. A missao e transformar o lugar abandonado numa fazenda produtiva ate a volta dele, cuidando da terra e dos animais estacao por estacao.
+personagens=Voce, o fazendeiro, e a vida simples do campo: o cachorro, as vacas, as galinhas e os vizinhos que compram a sua producao.
+importancia=Levou a formula de simulacao de fazenda da serie para o portatil. E o ancestral dos jogos calmos de rotina, como Stardew Valley.
+jogabilidade=Plantar, regar, colher, cuidar dos animais e vender, com um calendario de estacoes e o cansaco do personagem para administrar. Nao ha inimigos: o desafio e organizar o tempo.
+curiosidades=Funciona no Game Boy original e tem cores no Game Boy Color. Esta versao e mais simples que as de console: nao tem casamento nem cidade completa.
+
+## GBC|Super Mario Bros. Deluxe (USA, Europe)
+historia=O Super Mario Bros. original: Bowser raptou a Princesa e Mario atravessa oito mundos ate o castelo final. A versao Deluxe junta tudo isso a varios extras.
+personagens=Mario e Luigi, a Princesa Toadstool, os Toads e Bowser com seu exercito de Goombas e Koopas.
+importancia=Uma conversao fiel do jogo que definiu os jogos de plataforma, com o conteudo do The Lost Levels incluido como bonus para quem completa desafios.
+jogabilidade=Plataforma 2D classico, com modo desafio (achar moedas vermelhas e ovos de Yoshi), corrida contra um fantasma, um modo para dois jogadores pelo cabo link e um album de fotos.
+curiosidades=Da para imprimir calendarios e figuras na Game Boy Printer. Tem ate uma brincadeira de previsao da sorte do dia no menu de extras.
