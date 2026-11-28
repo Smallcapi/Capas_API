@@ -1,4 +1,4 @@
-## GBC|Pokemon - Crystal Version (USA)
+## GBC|Pokemon - Crystal Version (USA, Europe)
 historia=A aventura se passa em Johto, tres anos depois de Red e Blue. Voce recebe um Pokemon do Professor Elm, persegue um rival que roubou um Pokemon do laboratorio e investiga o lendario Suicune, que aparece pelo caminho. Depois da Liga, ainda da para voltar a Kanto.
 personagens=Pela primeira vez da para jogar como menina (Kris). O rival Silver e filho do lider da Equipe Rocket; Eusine persegue Suicune; e Red, o heroi do primeiro jogo, espera no topo do Monte Prata.
 importancia=E a versao mais completa da segunda geracao, que trouxe relogio de tempo real, dia e noite, criacao de Pokemon (breeding) e 100 criaturas novas. Muitos fas a consideram a melhor aventura Pokemon portatil.

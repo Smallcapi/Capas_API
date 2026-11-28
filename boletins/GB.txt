@@ -19,7 +19,7 @@ importancia=Foi a virada de Wario de vilao para protagonista. O jogo trocou o pu
 jogabilidade=Plataforma com chapeus que dao poderes (touro, jato, dragao) e muitos tesouros escondidos. O final depende de quanto dinheiro voce juntou, o que incentiva a voltar nas fases.
 curiosidades=Tem seis finais diferentes, conforme o tamanho da fortuna. E o ultimo jogo com Super Mario Land no nome.
 
-## GB|Donkey Kong (Japan, USA) (En) (SGB Enhanced)
+## GB|Donkey Kong (Japan, USA) (SGB Enhanced)
 historia=Comeca como o arcade de 1981: Mario sobe as vigas para salvar Pauline do Donkey Kong. Depois das quatro fases conhecidas, o macaco foge com ela, e comeca uma aventura nova com mais de 90 fases por cidades, florestas e torres.
 personagens=Mario, Pauline e Donkey Kong, alem do Donkey Kong Jr. que ajuda o pai em algumas partes.
 importancia=E considerado o precursor da serie Mario vs. Donkey Kong. Mostrou que um arcade antigo podia virar um jogo de quebra-cabeca e plataforma enorme no Game Boy.

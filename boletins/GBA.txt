@@ -5,7 +5,7 @@ importancia=E considerado um dos melhores Castlevania e um dos melhores jogos do
 jogabilidade=Exploracao no estilo metroidvania: um castelo enorme interligado, armas, magias e mais de 100 almas que dao poderes. Ha varios finais conforme os itens que voce encontra. Uns 8 a 10 horas.
 curiosidades=Ganhou uma continuacao direta no Nintendo DS, Dawn of Sorrow. Depois de terminar, abre-se um modo para jogar com outro personagem.
 
-## GBA|Metroid Fusion (USA)
+## GBA|Metroid Fusion (USA, Australia)
 historia=Samus e infectada por um parasita chamado X durante uma missao e quase morre. Ela sobrevive com uma vacina feita com celulas de um Metroid e vai a estacao espacial B.S.L., onde os X estao copiando criaturas e ate ela mesma: o SA-X.
 personagens=Samus Aran; o computador da nave, que ela chama de Adam por lembrar um antigo comandante; e o SA-X, uma copia dela com todos os seus poderes, que persegue o jogador.
 importancia=Primeiro Metroid 2D novo em oito anos. Apostou numa historia mais guiada e em momentos de suspense, e virou referencia de tensao em jogos de acao 2D.
@@ -54,21 +54,21 @@ importancia=E um remake portatil de Harvest Moon: Back to Nature e um dos mais q
 jogabilidade=Plantar, criar animais, minerar, pescar, participar de festivais e fazer amizade com presentes. Cada dia tem horario e cansaco, e as estacoes mudam o que da para fazer.
 curiosidades=Existe uma versao alternativa, More Friends of Mineral Town, em que voce joga como menina e as opcoes de casamento mudam.
 
-## GBA|Kirby & The Amazing Mirror (USA) (Virtual Console)
+## GBA|Kirby & the Amazing Mirror (USA)
 historia=Um Meta Knight sombrio sai do Mundo dos Espelhos e divide Kirby em quatro Kirbys de cores diferentes. Eles precisam reunir os pedacos do espelho quebrado para salvar o mundo.
 personagens=Os quatro Kirbys (rosa, amarelo, vermelho e verde), Meta Knight e sua copia sombria, Dark Meta Knight.
 importancia=Trocou as fases em linha reta por um mundo aberto interligado, no estilo Metroid, algo diferente na serie Kirby.
 jogabilidade=Kirby engole inimigos e copia os poderes deles. O mundo e um labirinto de areas ligadas por espelhos, e voce pode chamar os outros Kirbys pelo celular, controlados pelo computador ou por amigos.
 curiosidades=O telefone do jogo tem bateria que se gasta, e chamar ajuda na hora certa e parte da estrategia.
 
-## GBA|Final Fantasy Tactics Advance (USA) (Virtual Console)
+## GBA|Final Fantasy Tactics Advance (USA, Australia)
 historia=Marche e seus amigos de escola encontram um livro antigo e acordam num mundo de fantasia chamado Ivalice. La, cada um vive a vida que sempre quis, e Marche precisa decidir se vale a pena voltar para a realidade.
-personagens=Marche, que quer ir para casa; Ritz, Mewt e Doned, que preferem ficar; e o clã de aventureiros que voce monta.
+personagens=Marche, que quer ir para casa; Ritz, Mewt e Doned, que preferem ficar; e o cla de aventureiros que voce monta.
 importancia=Levou a estrategia profunda de Final Fantasy Tactics para o portatil, com uma historia mais leve sobre escapar da realidade.
 jogabilidade=Batalhas taticas por turnos com dezenas de classes e habilidades aprendidas pelos equipamentos. Cada luta tem leis dos Juizes que proibem certas acoes, e quebra-las tem consequencia.
 curiosidades=Tem mais de 300 missoes. Ivalice, o mundo do jogo, tambem e o cenario de Final Fantasy XII.
 
-## GBA|Metroid - Zero Mission (USA) (Virtual Console)
+## GBA|Metroid - Zero Mission (USA)
 historia=Recria a primeira missao de Samus Aran: ir ao planeta Zebes destruir os Piratas Espaciais e o Mother Brain. Depois do final original, a historia continua com uma parte inedita.
 personagens=Samus Aran, os Piratas Espaciais, o Mother Brain e o dragao Ridley.
 importancia=Um remake que muitos consideram a melhor forma de conhecer a origem de Metroid, com a parte nova revelando mais sobre Samus.
@@ -88,3 +88,108 @@ personagens=O protagonista e o rival (Brendan ou May), os lideres das duas equip
 importancia=Versao definitiva da terceira geracao, com a Battle Frontier, um parque de desafios que muitos consideram o melhor pos-jogo de Pokemon.
 jogabilidade=Captura e batalha por turnos, agora com habilidades e naturezas em cada Pokemon e batalhas em dupla. Concursos de beleza e bases secretas completam a aventura.
 curiosidades=O relogio interno faz eventos como mares e berries dependerem do tempo real.
+
+## GBA|Legend of Zelda, The - The Minish Cap (USA)
+historia=Hyrule comemora o Festival Picori quando o feiticeiro Vaati aparece, transforma a princesa Zelda em pedra e solta monstros pelo reino. Link parte para encontrar os Picori, um povo minusculo que so as criancas conseguem ver, e restaurar a espada sagrada deles.
+personagens=Link; a princesa Zelda, sua amiga de infancia; Ezlo, um chapeu falante e rabugento que acompanha Link e o ajuda a encolher; e Vaati, o feiticeiro que quer um poder lendario.
+importancia=Feito pela Capcom (estudio Flagship) junto com a Nintendo, e um dos Zelda 2D mais caprichados no visual. Conta a origem de Vaati e da Four Sword.
+jogabilidade=Aventura vista de cima, com masmorras, itens e quebra-cabecas. A grande ideia e encolher ao tamanho dos Picori: uma poca de agua vira lago e um buraco no chao vira caverna. Os Kinstones, pedacos de pedra que voce junta com os de outros personagens, abrem segredos pelo mapa.
+curiosidades=A mesma Capcom tinha feito os dois Oracle do Game Boy Color. Nos Estados Unidos o jogo so saiu em janeiro de 2005, meses depois do Japao e da Europa.
+
+## GBA|Legend of Zelda, The - A Link to the Past & Four Swords (USA, Australia)
+historia=Em A Link to the Past, o mago Agahnim toma o castelo de Hyrule e faz desaparecer os descendentes dos Sete Sabios. Link acorda com um pedido de ajuda da princesa Zelda e acaba atravessando dois mundos: o da Luz e o das Trevas. Em Four Swords, Link puxa uma espada que o divide em varias copias para enfrentar o feiticeiro Vaati.
+personagens=Link; a princesa Zelda; o mago Agahnim; o anciao Sahasrahla, que orienta a busca; e, em Four Swords, ate quatro Links de cores diferentes.
+importancia=Traz um dos Zelda mais influentes de todos os tempos, original do Super Nintendo, e estreia Four Swords, o primeiro Zelda multijogador.
+jogabilidade=A Link to the Past e aventura vista de cima, com masmorras, itens e a troca entre os dois mundos para resolver enigmas. Four Swords e para 2 a 4 pessoas, cada uma com seu GBA e cartucho ligados por cabo: o grupo coopera, mas disputa as rupias.
+curiosidades=Quem termina os dois jogos libera uma masmorra extra dentro de A Link to the Past.
+
+## GBA|Pokemon - Fire Red Version (USA)
+historia=Remake de Pokemon Red: voce sai de Pallet Town com seu primeiro Pokemon, recebido do Professor Oak, para completar a Pokedex, vencer os oito ginasios de Kanto e enfrentar a Equipe Rocket. Depois da Liga, a aventura continua nas Ilhas Sevii, uma regiao nova.
+personagens=O protagonista (agora pode ser menino ou menina), o rival Blue, o Professor Oak e Giovanni, chefe da Equipe Rocket.
+importancia=Recriou a primeira geracao com os graficos e regras da terceira, e foi o jeito de uma nova leva de jogadores conhecer Kanto. Junto com Leaf Green, e uma das versoes mais vendidas do GBA.
+jogabilidade=Captura e batalha por turnos, com habilidades, naturezas e batalhas em dupla da terceira geracao. Ganhou dicas para iniciantes e uma ajuda que relembra o que fazer. Trocas com Ruby, Sapphire e Emerald ajudam a completar a Pokedex.
+curiosidades=O cartucho vinha acompanhado do adaptador sem fio do GBA, que permitia trocas e batalhas sem cabo.
+
+## GBA|Fire Emblem (USA, Australia)
+historia=No continente de Elibe, a jovem Lyn descobre que e neta de um marques e parte para reencontrar a familia. Depois, a historia passa para Eliwood e Hector, dois jovens nobres que investigam o sumico do pai de Eliwood e esbarram na Black Fang, um grupo de assassinos.
+personagens=Lyn, guerreira das planicies; Eliwood, herdeiro gentil; Hector, irmao do marques de Ostia, impulsivo e forte; e voce, o estrategista que guia o exercito. O vilao e o misterioso Nergal.
+importancia=Foi o primeiro Fire Emblem lancado fora do Japao. A fama de Marth e Roy no Super Smash Bros. Melee ajudou a Nintendo a decidir trazer a serie para o ocidente.
+jogabilidade=Estrategia por turnos num mapa quadriculado, com triangulo de armas (espada vence machado, machado vence lanca, lanca vence espada) e conversas de apoio entre personagens. Quem cai em batalha morre de vez. A parte da Lyn funciona como tutorial.
+curiosidades=E uma prequela de Fire Emblem - Fuuin no Tsurugi, lancado so no Japao, em que o protagonista e Roy, filho de Eliwood.
+
+## GBA|Golden Sun (USA, Europe)
+historia=Tres anos depois de uma tempestade que destruiu parte da vila de Vale, Isaac e Garet veem um grupo roubar as Estrelas Elementais do templo sagrado da vila. As Estrelas podem acender os quatro Farois e liberar a Alquimia, um poder antigo, e os dois partem atras dos ladroes.
+personagens=Isaac, o heroi silencioso; Garet, o amigo forte; Ivan, um jovem que le pensamentos; Mia, curandeira; e Saturos e Menardi, que lideram o roubo, com o misterioso Felix.
+importancia=Feito pela Camelot, mostrou do que o GBA era capaz em graficos e som, e virou um dos RPGs mais lembrados do portatil.
+jogabilidade=RPG por turnos com a Psynergy, magia que tambem serve fora das lutas para mover pilares, ler mentes e resolver enigmas. Os Djinn, criaturinhas que voce coleta, mudam a classe dos personagens e permitem invocacoes.
+curiosidades=A trilha e de Motoi Sakuraba. A historia termina em aberto e continua direto em Golden Sun - The Lost Age.
+
+## GBA|Castlevania - Circle of the Moon (USA)
+historia=Em 1830, a vampira Camilla tenta ressuscitar o conde Dracula. O cacador Morris Baldwin e levado para o castelo, e seu aprendiz Nathan Graves precisa atravessa-lo para salvar o mestre.
+personagens=Nathan Graves, o protagonista; Morris Baldwin, seu mestre; Hugh Baldwin, filho de Morris, que ve Nathan como rival; Camilla e o proprio Dracula.
+importancia=Foi um dos jogos de lancamento do GBA e mostrou que um Castlevania no estilo de Symphony of the Night cabia num portatil.
+jogabilidade=Exploracao no estilo metroidvania com o chicote e armas secundarias. O sistema DSS combina cartas encontradas pelo castelo para criar dezenas de efeitos, de magias a transformacoes.
+curiosidades=Foi feito pela equipe de Kobe da Konami, e nao pela de Koji Igarashi. A imagem escura era dificil de ver na tela sem luz do primeiro GBA.
+
+## GBA|Castlevania - Harmony of Dissonance (USA)
+historia=Em 1748, Juste Belmont, neto de Simon Belmont, entra num castelo misterioso para resgatar sua amiga de infancia Lydie, que foi raptada. Com ele vai Maxim, seu amigo, que voltou de uma longa viagem sem lembrar de muita coisa.
+personagens=Juste Belmont, cacador de vampiros; Maxim Kischine, seu amigo e rival; e Lydie Erlanger, a amiga sequestrada.
+importancia=Primeiro Castlevania de GBA com Koji Igarashi como produtor. Corrigiu a imagem escura do anterior com cores fortes e sprites grandes.
+jogabilidade=Metroidvania com dois castelos parecidos que se completam. Livros de magia se combinam com as armas secundarias para criar ataques novos, e Juste tem uma esquiva rapida.
+curiosidades=A trilha sonora foi muito criticada pela qualidade do som, bem abaixo do visual do jogo.
+
+## GBA|Wario Land 4 (USA, Europe)
+historia=Wario le no jornal sobre uma piramide escondida na floresta, cheia de tesouros, e vai atras dela no seu carro. La dentro, descobre que o lugar esta sob o poder de uma vila chamada Golden Diva.
+personagens=Wario, ganancioso como sempre; Golden Diva, dona da piramide; e um gatinho preto misterioso que aparece pelo caminho.
+importancia=Primeiro Wario Land feito para o GBA e um dos melhores jogos de plataforma do console, com fases criativas e muita personalidade.
+jogabilidade=Plataforma 2D: em cada fase voce acha quatro pedacos de joia e o Keyzer, a chave da saida. Ao apertar o interruptor no fim, comeca uma contagem regressiva para voltar ao inicio antes que o tempo acabe. Inimigos transformam Wario (em chama, bola de neve, zumbi...), e cada transformacao serve para resolver um trecho. Moedas compram itens para as lutas com os chefes.
+curiosidades=Diferente dos anteriores, Wario aqui tem uma barra de coracoes e pode perder.
+
+## GBA|WarioWare, Inc. - Mega Microgame$! (USA)
+historia=Wario ve um jogo fazer sucesso na TV e decide abrir sua propria empresa de videogames para ficar rico. Como nao quer trabalhar sozinho, chama os amigos da cidade de Diamond City para criar os jogos.
+personagens=Wario, o chefe; Mona, que trabalha em mil bicos; Jimmy T., o dancarino; Dribble e Spitz, os taxistas; 9-Volt, o menino fa de Nintendo; Orbulon, um alienigena; Dr. Crygor, cientista; e as ninjas Kat e Ana.
+importancia=Inventou o genero dos microjogos e deu origem a uma serie longa da Nintendo.
+jogabilidade=Dezenas de microjogos que duram poucos segundos cada, com uma ordem simples (desvie!, pegue!, entre!). Eles vem em sequencia e ficam cada vez mais rapidos; erre quatro e acabou. Sao cerca de 200 no total.
+curiosidades=A ideia nasceu de minijogos do Mario Artist - Polygon Studio, lancado para o 64DD no Japao. Varios microjogos homenageiam jogos antigos da Nintendo.
+
+## GBA|Super Mario Advance 2 - Super Mario World (USA, Australia)
+historia=Mario, Luigi e a Princesa vao passear na Dinosaur Land, mas Bowser sequestra a Princesa. Os irmaos atravessam a ilha, libertam os Yoshis e invadem os castelos dos Koopalings.
+personagens=Mario, Luigi, Yoshi, a Princesa, os sete Koopalings e Bowser.
+importancia=Leva para o portatil Super Mario World, um dos maiores jogos de plataforma da historia, original do Super Nintendo.
+jogabilidade=Plataforma 2D com mapa de mundo, saidas secretas, capa para voar e o Yoshi, que come inimigos. Luigi pode ser escolhido a qualquer momento e controla diferente, com pulo mais alto. Inclui tambem o Mario Bros. classico para varias pessoas.
+curiosidades=As fases tem 96 saidas no total, e achar todas e o desafio de quem quer fechar o jogo.
+
+## GBA|Advance Wars 2 - Black Hole Rising (USA, Australia)
+historia=O exercito Black Hole volta a atacar e invade as quatro nacoes ao mesmo tempo. Orange Star, Blue Moon, Yellow Comet e Green Earth precisam se unir para expulsar os invasores de cada continente.
+personagens=Andy, Max, Sami e Nell, da Orange Star; Olaf, Eagle e Kanbei, das outras nacoes; e os comandantes da Black Hole: Hawke, Lash, Adder e Flak.
+importancia=Continuacao que aprofundou tudo do primeiro jogo e e considerada por muitos a melhor da serie no portatil.
+jogabilidade=Estrategia por turnos em mapa quadriculado, com novos comandantes, o Neotanque e o Super Poder, uma versao mais forte do poder especial de cada comandante. Tem campanha, editor de mapas e partidas para ate 4 pessoas.
+curiosidades=Assim como o primeiro, so saiu no Japao anos depois, numa coletanea com os dois jogos.
+
+## GBA|Mario Kart - Super Circuit (USA)
+historia=Nao ha uma historia: oito personagens do universo Mario disputam corridas de kart por taca.
+personagens=Mario, Luigi, Peach, Toad, Yoshi, Donkey Kong, Wario e Bowser.
+importancia=Primeiro Mario Kart de portatil, feito pela Intelligent Systems.
+jogabilidade=Corrida com itens como cascos, bananas e cogumelos. Tem modos Grand Prix, Time Trial e Battle, e multijogador para ate 4 pessoas por cabo, inclusive com um so cartucho, em modo limitado.
+curiosidades=Alem das 20 pistas novas, da para desbloquear todas as 20 pistas do Super Mario Kart do Super Nintendo.
+
+## GBA|Mega Man Battle Network (USA)
+historia=No ano 200X, quase tudo na cidade funciona por uma grande rede de computadores. O garoto Lan Hikari e seu NetNavi, MegaMan.EXE, um programa de inteligencia artificial, enfrentam a WWW, organizacao que espalha virus e ataques pela rede.
+personagens=Lan Hikari; MegaMan.EXE, seu parceiro digital; Mayl e Dex, colegas de escola; e Dr. Wily, lider da WWW.
+importancia=Reinventou Mega Man como RPG de acao e virou uma serie de seis jogos principais no GBA, com anime e mangas.
+jogabilidade=Lan anda pelo mundo real e conecta MegaMan a aparelhos; dentro da rede, as lutas acontecem numa grade de 3x3 para cada lado, em tempo real. Antes de cada rodada, voce escolhe Battle Chips sorteados, que sao ataques e defesas, e monta sua pasta de chips como um deck.
+curiosidades=Ganhou cinco continuacoes no GBA, e a partir do terceiro jogo cada titulo saiu em duas versoes.
+
+## GBA|Sonic Advance (USA) (En,Ja)
+historia=O Dr. Eggman volta a capturar os animais da South Island para transforma-los em robos, e Sonic e os amigos correm para impedir.
+personagens=Sonic, Tails, Knuckles e Amy, todos jogaveis, cada um com um jeito proprio; e o Dr. Eggman.
+importancia=Um dos primeiros jogos da Sega num console da Nintendo depois que a empresa deixou de fabricar consoles, e um retorno ao Sonic 2D classico.
+jogabilidade=Plataforma 2D em alta velocidade, com fases cheias de loops e caminhos alternativos. Tails voa, Knuckles plana e escala paredes, e Amy luta com um martelo. Estagios especiais rendem as Esmeraldas do Caos.
+curiosidades=Foi feito pela Dimps com o Sonic Team. Tem o Tiny Chao Garden, que trocava Chao com o Sonic Adventure 2 Battle do GameCube.
+
+## GBA|Final Fantasy VI Advance (USA)
+historia=Num mundo onde a magia tinha sumido havia mil anos, o Imperio Gestahl a recria usando os Espers, criaturas magicas. Terra, uma jovem com poderes que ninguem entende, escapa do controle do Imperio e se junta aos Returners, a resistencia.
+personagens=Terra; Locke, o cacador de tesouros; Edgar, o rei inventor, e seu irmao Sabin; Celes, ex-general do Imperio; e Kefka, o bobo da corte cruel do Imperador.
+importancia=Final Fantasy VI e considerado um dos maiores RPGs da historia. Esta versao, uma das ultimas grandes do GBA, trouxe uma traducao nova e conteudo extra.
+jogabilidade=RPG por turnos com barra de tempo (ATB). Mais de dez personagens jogaveis, cada um com uma habilidade especial, e Espers que ensinam magias e fazem invocacoes.
+curiosidades=Ganhou Espers novos e a Dragons' Den, uma masmorra extra para depois do jogo, que nao existiam no Super Nintendo.
